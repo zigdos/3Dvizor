@@ -1,0 +1,10 @@
+.{
+    .name = .vizor3d,
+    .version = "1.0.0",
+    .fingerprint = 0x4c90789882030b4,
+    .minimum_zig_version = "0.14.0",
+    .dependencies = .{
+        .basicz = .{ .path = "../basicz" },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "icon", "README.md", "LICENSE.txt" },
+}
